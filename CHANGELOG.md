@@ -7,3 +7,4 @@
 - 2026-11-12: Update student portfolio layout
 - 2026-11-16: Fix form validation
 - 2026-11-25: Fix form validation
+- 2026-11-28: Fix form validation
