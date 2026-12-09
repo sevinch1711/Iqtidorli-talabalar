@@ -9,3 +9,4 @@
 - 2026-11-25: Fix form validation
 - 2026-11-28: Fix form validation
 - 2026-12-04: Update module features
+- 2026-12-09: Update module features
